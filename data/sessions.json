@@ -1,0 +1,19 @@
+{
+  "instances": [
+    {
+      "id": "agent-1769023069022-m1vi5oy",
+      "name": "shell-to-ui-tool-for-k8s-operations",
+      "task": "understand the shell scripts and find the useful operations user can do from ui without going to shell and execute it there. the path of the script exists in /Users/raushrak/Desktop/git_storage/facore-tenancies.",
+      "workingDirectory": "/Users/raushrak/Documents",
+      "createdAt": 1769023069022
+    },
+    {
+      "id": "agent-1769023965709-vh1jdzz",
+      "name": "improve all scripts in path - ~/Desktop/git_storage/facore-tenancies",
+      "task": "improve all scripts in path - ~/Desktop/git_storage/facore-tenancies",
+      "workingDirectory": "~/Desktop/git_storage/facore-tenancies",
+      "createdAt": 1769023965709
+    }
+  ],
+  "lastUpdated": 1769085800106
+}
